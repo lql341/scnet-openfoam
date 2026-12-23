@@ -80,4 +80,4 @@ bash scripts/validate.sh
 
 这只检查仓库脚本和文档，不编译 OpenFOAM，也不访问集群。
 
-MIT 许可证。
+MITNC-1.0 许可证。

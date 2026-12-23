@@ -90,4 +90,4 @@ bash scripts/validate.sh
 This only checks repository scripts and documentation. It never compiles
 OpenFOAM or accesses a cluster.
 
-MIT licensed.
+MITNC-1.0 licensed.
